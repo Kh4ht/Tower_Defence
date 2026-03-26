@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 280a5c887d82d49fcb9c3e6ec8277c07, type: 3}
+  m_Name: 1.1
+  m_EditorClassIdentifier: 
+  identity:
+    ID: 
+    _ID: 
+    _displayName: 
+    _displayIcon: {fileID: 0}
+    _description: 
+  sceneAsset: {fileID: 102900000, guid: 2cda990e2423bbf4892e6590ba056729, type: 3}
+  sceneName: 1.1
+  lvlDesignData:
+    _levelDescription: 'Start Level Scrap Amount: " 200 "
+
+
+      Waves Count: "
+      2 "
+
+
+      Enemies Summary:
+
+
+      Skeleton: " 15 "
+
+
+      Total Power Level:
+      ##
+
+'
+    startLevelScrapAmount: 200
+    waves:
+    - _description: 'Wave 1
+
+
+
+        Wave End Delay: 2s
+
+'
+      delayAfterWaveEnds: 2
+      entries:
+      - _description: 'Entry 1
+
+
+          Selected Paths : <b><color=white>
+
+          Path
+          ???: Middle</color></b>
+
+
+          Repetition : <b><color=white>5</color></b>
+          Times.
+
+
+          Delay After Entry : <b><color=white>1 s</color></b>'
+        repeatEntryAmount: 5
+        delayAfterEntryEnds: 1
+        enemyPaths:
+        - _pathName: Path 1
+          enemyData: {fileID: 11400000, guid: c4aac93434a29405b920c8f2a0351e8b, type: 2}
+          pathSelectedSides: 1
+    - _description: 'Wave 2
+
+
+
+        Wave End Delay: 2s
+
+'
+      delayAfterWaveEnds: 2
+      entries:
+      - _description: 'Entry 1
+
+
+          Selected Paths : <b><color=white>
+
+          Path
+          ???: Right, Left</color></b>
+
+
+          Repetition : <b><color=white>5</color></b>
+          Times.
+
+
+          Delay After Entry : <b><color=white>1 s</color></b>'
+        repeatEntryAmount: 5
+        delayAfterEntryEnds: 1
+        enemyPaths:
+        - _pathName: Path 1
+          enemyData: {fileID: 11400000, guid: c4aac93434a29405b920c8f2a0351e8b, type: 2}
+          pathSelectedSides: 6

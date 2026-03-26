@@ -1,0 +1,13 @@
+﻿[*.cs]
+
+# IDE0022: Use block body for methods
+csharp_style_expression_bodied_methods = when_on_single_line
+
+# IDE0052: Remove unread private members
+dotnet_diagnostic.IDE0052.severity = suggestion
+
+# IDE0011: Add braces
+csharp_prefer_braces = when_multiline
+
+# IDE0011: Add braces
+dotnet_diagnostic.IDE0011.severity = none

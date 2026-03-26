@@ -1,0 +1,13 @@
+{
+    "asset": "b3a0fada086ab4087ab24879aa2a0723",
+    "fileName": "01989a6a-5d51-7425-892d-29f0aef9589b.wav",
+    "prompt": "group of bones falling",
+    "negativePrompt": "",
+    "model": "0ee39b33-2893-4e0f-8c46-0e0bdd4eda85",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "a8b2dc5c2cac52db65eb21ad64547013",
+    "duration": 1.0,
+    "autoTrim": true,
+    "hasReference": true
+}

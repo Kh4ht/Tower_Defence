@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 769b842878a2d456ba9d6d1ab3ea374a, type: 3}
+  m_Name: Tesla Tower Line Bullet Module
+  m_EditorClassIdentifier: Assembly-CSharp::LineBulletModule
+  baseDamage:
+  - 1
+  - 1.5
+  - 2
+  - 2.5
+  - 3
+  - 3.5
+  shootCooldown:
+  - 2
+  - 1.8
+  - 1.6
+  - 1.4
+  - 1.2
+  - 1
+  spawnOffset: {x: 0, y: 0}
+  onShootSFX: []
+  LineRendererAnim:
+  - {fileID: 2100000, guid: 986bee37454e64a9eaaa3aec76991cdd, type: 2}
+  - {fileID: 2100000, guid: d8f452182a5ed41e2913dc9983e1f884, type: 2}
+  - {fileID: 2100000, guid: 1923627b3ab6a4273a67e1fa376c2088, type: 2}
+  - {fileID: 2100000, guid: 2d08bad70072c4d258bc375bf48ec9cf, type: 2}
+  - {fileID: 2100000, guid: 4de64992f2b2e483ca79d8bac6d757a9, type: 2}
+  - {fileID: 2100000, guid: 455df8a8442f04e54840422e0e41d1cd, type: 2}
+  shootDuration:
+  - 0.5
+  - 0.6
+  - 0.7
+  - 0.8
+  - 0.9
+  - 1

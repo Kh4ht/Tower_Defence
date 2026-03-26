@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05f94682f5ad443788e792137c3ca3e6, type: 3}
+  m_Name: Hamzah
+  m_EditorClassIdentifier: Assembly-CSharp::HeroData
+  identity:
+    ID: Hamzah__5b1eeed3
+    _ID: Hamzah__5b1eeed3
+    displayName: Hamzah
+    displayIcon: {fileID: 1841769471410288810, guid: cfa18486d65254c1d81f28a22176a9fc, type: 3}
+    description: 
+  prefab: {fileID: 6362616325953354348, guid: a087cc3ad86b4402494e47267ee2e886, type: 3}
+  spriteSize: 0.332
+  isFlying: 0
+  moveSpeedEnum: 2
+  modules: []
+  physical: 1
+  fire: 1
+  ice: 1
+  infSFX:
+    death: []
+  InfAnimD:
+    idle:
+      right:
+      - frames:
+        - {fileID: 7120908054188508138, guid: 6b204360f730e4a579c68df16e6bf43e, type: 3}
+        - {fileID: 3556818512993496154, guid: 6b204360f730e4a579c68df16e6bf43e, type: 3}
+        - {fileID: -436520687718636308, guid: 6b204360f730e4a579c68df16e6bf43e, type: 3}
+        - {fileID: 6036841751744528948, guid: 6b204360f730e4a579c68df16e6bf43e, type: 3}
+        - {fileID: 827718082314546515, guid: 6b204360f730e4a579c68df16e6bf43e, type: 3}
+        - {fileID: -1168084311288739690, guid: 6b204360f730e4a579c68df16e6bf43e, type: 3}
+        - {fileID: 4805101964525223090, guid: 6b204360f730e4a579c68df16e6bf43e, type: 3}
+      left:
+      - frames:
+        - {fileID: 5937744744153912630, guid: 8c1cae6805d7649ceb3485a7895d7bb1, type: 3}
+        - {fileID: 7064798381979261496, guid: 8c1cae6805d7649ceb3485a7895d7bb1, type: 3}
+        - {fileID: -6543355964320727576, guid: 8c1cae6805d7649ceb3485a7895d7bb1, type: 3}
+        - {fileID: 5421219186959532378, guid: 8c1cae6805d7649ceb3485a7895d7bb1, type: 3}
+        - {fileID: 1307076773432029980, guid: 8c1cae6805d7649ceb3485a7895d7bb1, type: 3}
+        - {fileID: 5784024291686195192, guid: 8c1cae6805d7649ceb3485a7895d7bb1, type: 3}
+        - {fileID: -3401408448210068176, guid: 8c1cae6805d7649ceb3485a7895d7bb1, type: 3}
+      up:
+      - frames:
+        - {fileID: 6597977892088003974, guid: 83e784350b26a47b38919e3144a8dfb0, type: 3}
+        - {fileID: 8426336441627046616, guid: 83e784350b26a47b38919e3144a8dfb0, type: 3}
+        - {fileID: 5347452766269540496, guid: 83e784350b26a47b38919e3144a8dfb0, type: 3}
+        - {fileID: -6099921752185090771, guid: 83e784350b26a47b38919e3144a8dfb0, type: 3}
+        - {fileID: 3218464454000091390, guid: 83e784350b26a47b38919e3144a8dfb0, type: 3}
+        - {fileID: 7357064970511710069, guid: 83e784350b26a47b38919e3144a8dfb0, type: 3}
+        - {fileID: -2320690903012010480, guid: 83e784350b26a47b38919e3144a8dfb0, type: 3}
+      down:
+      - frames:
+        - {fileID: 1841769471410288810, guid: cfa18486d65254c1d81f28a22176a9fc, type: 3}
+        - {fileID: 5655420197839043841, guid: cfa18486d65254c1d81f28a22176a9fc, type: 3}
+        - {fileID: -1238578798468437488, guid: cfa18486d65254c1d81f28a22176a9fc, type: 3}
+        - {fileID: -5699091416268672408, guid: cfa18486d65254c1d81f28a22176a9fc, type: 3}
+        - {fileID: -3837068190269259295, guid: cfa18486d65254c1d81f28a22176a9fc, type: 3}
+        - {fileID: 3266053677863831028, guid: cfa18486d65254c1d81f28a22176a9fc, type: 3}
+        - {fileID: 4666220695414159276, guid: cfa18486d65254c1d81f28a22176a9fc, type: 3}
+    spawn: []
+    death:
+    - frames: []
+    - frames: []
+    - frames: []
+    - frames: []
+    walk:
+      right:
+        frames: []
+      left:
+        frames: []
+      up:
+        frames: []
+      down:
+        frames:
+        - {fileID: 4006937064041055940, guid: 8363d7da4687747818697b03b4c5aced, type: 3}
+        - {fileID: -7296305893648269071, guid: 8363d7da4687747818697b03b4c5aced, type: 3}
+        - {fileID: 5418081325960502389, guid: 8363d7da4687747818697b03b4c5aced, type: 3}
+        - {fileID: 5262712573803338939, guid: 8363d7da4687747818697b03b4c5aced, type: 3}
+        - {fileID: 1126311550664399897, guid: 8363d7da4687747818697b03b4c5aced, type: 3}
+        - {fileID: 30732932461038114, guid: 8363d7da4687747818697b03b4c5aced, type: 3}
+      upRight:
+        frames: []
+      upLeft:
+        frames: []
+      downRight:
+        frames: []
+      downLeft:
+        frames: []
+  maxHealth: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+  baseDamage:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0

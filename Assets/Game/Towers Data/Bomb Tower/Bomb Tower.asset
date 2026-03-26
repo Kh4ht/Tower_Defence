@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c6b64c27f07f4c9999995a4d620a390, type: 3}
+  m_Name: Bomb Tower
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  identity:
+    ID: Bomb Tower__58f28dfc
+    _ID: Bomb Tower__58f28dfc
+    _displayName: Bomb Tower
+    _displayIcon: {fileID: 0}
+    _description: 
+  prefab: {fileID: 6311048899929140638, guid: 34cd797baa7e7452ea737e2d2afcc34a, type: 3}
+  purchasePrice: 6400000082000000a6000000c8000000ea00000023010000
+  range:
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  modules:
+  - {fileID: 11400000, guid: 3cd2641c5c1034deb8c087eeb973eb24, type: 2}

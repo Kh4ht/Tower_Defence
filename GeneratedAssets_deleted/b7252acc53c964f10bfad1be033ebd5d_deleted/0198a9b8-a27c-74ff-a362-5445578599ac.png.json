@@ -1,0 +1,20 @@
+{
+    "asset": "b7252acc53c964f10bfad1be033ebd5d",
+    "fileName": "0198a9b8-a27c-74ff-a362-5445578599ac.png",
+    "prompt": "animation controller image for script icon",
+    "negativePrompt": "",
+    "model": "b91fcf71-f4cf-43cb-ba1e-1f22a1296e46",
+    "modelName": "8-bit Pixel",
+    "customSeed": -1,
+    "w3CTraceId": "156ed45fddef2629a5bc0a43ee89cfa3",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

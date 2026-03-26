@@ -1,0 +1,13 @@
+{
+    "asset": "94297e5f34e044e5083a0ed2c813dd2f",
+    "fileName": "01989a62-8c02-7931-817f-732021eabc65.wav",
+    "prompt": "bones falling at one time",
+    "negativePrompt": "",
+    "model": "0ee39b33-2893-4e0f-8c46-0e0bdd4eda85",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "2c553159539f0b22536efe609f6a9e67",
+    "duration": 1.0,
+    "autoTrim": true,
+    "hasReference": false
+}

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39bb4306812864071a10c7f0cfe06585, type: 3}
+  m_Name: Game Data Base
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDataBase
+  confirmImg: {fileID: 2691747864666582810, guid: 3c0db1b2a6d334665884f10bdc877dbd, type: 3}
+  upgradeImg: {fileID: -3425988191656586072, guid: 3c0db1b2a6d334665884f10bdc877dbd, type: 3}
+  sellImg: {fileID: 7005213801479958519, guid: 3c0db1b2a6d334665884f10bdc877dbd, type: 3}
+  InfSetPointImg: {fileID: 7091240135733782702, guid: 3c0db1b2a6d334665884f10bdc877dbd, type: 3}
+  defaultCursor: {fileID: 2800000, guid: 08251b658f00a48a5b26b1ec04c7dea0, type: 3}
+  setInfStandPosCursor: {fileID: 2800000, guid: 7c5d7c11f4a1347a9a4074a52b81f34a, type: 3}
+  PathLabelPrefab: {fileID: 2590894755390209920, guid: 6e8aa14309bb94dc8b8167da53d6ac0c, type: 3}
+  enemiesDB:
+  - {fileID: 11400000, guid: c4aac93434a29405b920c8f2a0351e8b, type: 2}
+  - {fileID: 11400000, guid: ef002d0db011641eca9f21dc0b10505a, type: 2}
+  heroesDB:
+  - {fileID: 11400000, guid: 212d32b1edd7e49d6b14c0a880290d6e, type: 2}
+  alliesDB:
+  - {fileID: 11400000, guid: fbf7cb369f73f4017b0a849d8adc26b0, type: 2}
+  towersDB:
+  - {fileID: 11400000, guid: 8155220c0dbf94df286be1a03696e9b1, type: 2}
+  - {fileID: 11400000, guid: e7ef6ada74ee442b2874e19fbcafd207, type: 2}
+  - {fileID: 11400000, guid: 470c3570f8ba242e4883ff2067ff23a0, type: 2}
+  - {fileID: 11400000, guid: f8673a2d865114731b8acd89b5f5e8cf, type: 2}
+  lvlsDB:
+  - {fileID: 11400000, guid: c18119bcea3864bac869f48b669203b5, type: 2}

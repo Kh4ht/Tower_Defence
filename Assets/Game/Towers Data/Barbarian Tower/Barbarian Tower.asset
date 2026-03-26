@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c6b64c27f07f4c9999995a4d620a390, type: 3}
+  m_Name: Barbarian Tower
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  identity:
+    ID: Barbarian Tower__c5412b23
+    _ID: Barbarian Tower__c5412b23
+    _displayName: Barbarian Tower
+    _displayIcon: {fileID: 0}
+    _description: 
+  prefab: {fileID: 1863974440591878924, guid: 4d18c8493f2134850a58aa2fd9b9f48f, type: 3}
+  purchasePrice: 370000004d00000059000000690000007d000000a9000000
+  range:
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  modules:
+  - {fileID: 11400000, guid: 0b8fe9cda2d9740c3a62b59470a45f23, type: 2}
